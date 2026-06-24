@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Session_1_b2 {
+public class Session_1_b3 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -17,15 +17,14 @@ public class Session_1_b2 {
         if (b == 0 || d == 0) {
             System.out.println("Mẫu số phải khác 0!");
         } else {
-            int tuTong = (a * d) + (b * c);
-            int mauTong = b * d;
+            int TongTu = (a * d) + (b * c);
+            int TongMau = b * d;
 
-            // Xử lý chuẩn dấu trừ đưa lên tử nếu mẫu bị âm
-            if (mauTong < 0) {
-                tuTong = -tuTong;
-                mauTong = -mauTong;
+            if (TongMau < 0) {
+                TongTu = -TongTu;
+                TongMau = -TongMau;
             }
-            System.out.println("Kết quả: " + tuTong + "/" + mauTong);
+            System.out.println("Kết quả: " + TongTu + "/" + TongMau);
         }
         sc.close();
     }
